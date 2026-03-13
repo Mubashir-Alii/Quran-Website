@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>قرآن ریڈر — نور القرآن اکیڈمی</title>
+  <meta name="description" content="تلاوت اور ترجمہ کے ساتھ آن لائن قرآن پاک پڑھیں۔ تمام 114 سورتیں آڈیو کے ساتھ دستیاب ہیں۔"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>"/>
+</head>
+<body class="quran-page">
+
+<div class="page-loader" id="pageLoader">
+  <div class="loader-logo">نور القرآن</div>
+  <div class="loader-spinner"></div>
+</div>
+
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">📖</div>
+    <div>
+      <span class="nav-logo-text">نور القرآن</span>
+      <span class="nav-logo-sub">آن لائن اکیڈمی</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">ہوم</a></li>
+    <li><a href="quran.html" class="active">قرآن ریڈر</a></li>
+    <li><a href="learn.html">قرآن سیکھیں</a></li>
+    <li><a href="tajweed.html">تجوید</a></li>
+    <li><a href="kids.html">کڈز زون</a></li>
+    <li><a href="contact.html">داخلہ لیں</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle">🌙</button>
+    <a href="contact.html" class="btn-enroll">مفت ٹرائل ←</a>
+  </div>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="quran-container">
+  <!-- Sidebar -->
+  <aside class="surah-sidebar" id="surahSidebar">
+    <div class="sidebar-header">
+      <h3>فہرستِ سورت</h3>
+      <div class="search-box">
+        <input type="text" id="surahSearch" placeholder="سورت تلاش کریں..."/>
+      </div>
+    </div>
+    <div class="surah-list" id="surahList">
+      <!-- Surahs loaded by JS -->
+      <div class="loading-spinner"></div>
+    </div>
+  </aside>
+
+  <!-- Reader Area -->
+  <main class="quran-main">
+    <div id="readerHeader" class="reader-header">
+      <div class="reader-welcome">
+        <h2>قرآن پاک <span>آن لائن</span></h2>
+        <p>بائیں جانب سے سورت منتخب کریں اور تلاوت شروع کریں۔</p>
+      </div>
+    </div>
+
+    <!-- Audio Player (Sticky) -->
+    <div id="audioSticky" class="audio-player-container" style="display:none;">
+      <div class="audio-info">
+        <div class="audio-title" id="nowPlaying">سورہ الفتح</div>
+        <div class="audio-reciter">قاری عبدالباسط عبد الصمد</div>
+      </div>
+      <audio id="quranAudio" controls>
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+
+    <div id="surahDisplay" class="surah-display">
+      <!-- Verses loaded by JS -->
+    </div>
+  </main>
+</div>
+
+<button class="fab" id="fabBtn" title="اوپر جائیں" style="display:none">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

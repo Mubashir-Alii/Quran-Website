@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>کڈز زون — نور القرآن اکیڈمی</title>
+  <meta name="description" content="بچوں کے لیے انٹرایکٹو لرننگ زون۔ عربی حروف، مختصر سورتیں، روزانہ کی دعائیں اور اللہ کے 99 نام۔"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌈</text></svg>"/>
+</head>
+<body class="kids-page">
+
+<div class="page-loader" id="pageLoader">
+  <div class="loader-logo">نور القرآن</div>
+  <div class="loader-spinner"></div>
+</div>
+
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">📖</div>
+    <div>
+      <span class="nav-logo-text">نور القرآن</span>
+      <span class="nav-logo-sub">آن لائن اکیڈمی</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">ہوم</a></li>
+    <li><a href="quran.html">قرآن ریڈر</a></li>
+    <li><a href="learn.html">قرآن سیکھیں</a></li>
+    <li><a href="tajweed.html">تجوید</a></li>
+    <li><a href="kids.html" class="active">کڈز زون</a></li>
+    <li><a href="contact.html">داخلہ لیں</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle">🌙</button>
+    <a href="contact.html" class="btn-enroll">مفت ٹرائل ←</a>
+  </div>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="kids-hero">
+  <div class="container">
+    <div class="fade-in">
+      <h1 style="font-size:3.5rem; color:var(--white); margin-bottom:1rem; text-shadow:0 4px 10px rgba(0,0,0,0.3);">کڈز <span>لرننگ</span> زون</h1>
+      <p style="font-size:1.2rem; color:var(--white); opacity:0.9;">کھیل کھیل میں قرآن اور دین کی باتیں سیکھیں!</p>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-badge" style="background:var(--emerald-light); color:var(--white);">🔤 حروف تہجی</div>
+      <h2 class="section-title" style="color:var(--emerald-dark);">عربی <span>حروف</span></h2>
+      <p class="section-desc">نیچے کسی بھی حرف پر کلک کریں تاکہ اس کی آواز سن سکیں۔</p>
+    </div>
+    <div class="alphabet-grid" id="alphabetGrid">
+      <!-- Loaded by JS -->
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-badge" style="background:var(--gold); color:var(--white);">📖 چھوٹی سورتیں</div>
+      <h2 class="section-title">سورتیں <span>یاد کریں</span></h2>
+    </div>
+    <div class="kids-surahs">
+      <div class="kids-surah-card fade-in">
+        <h4>سورۃ الاخلاص</h4>
+        <div class="arabic-text">قُلْ هُوَ اللَّهُ أَحَدٌ...</div>
+        <p>اللہ ایک ہے...</p>
+      </div>
+      <div class="kids-surah-card fade-in">
+        <h4>سورۃ الفلق</h4>
+        <div class="arabic-text">قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ...</div>
+        <p>میں پناہ مانگتا ہوں صبح کے رب کی...</p>
+      </div>
+      <div class="kids-surah-card fade-in">
+        <h4>سورۃ الناس</h4>
+        <div class="arabic-text">قُلْ أَعُوذُ بِرَبِّ النَّاسِ...</div>
+        <p>میں پناہ مانگتا ہوں لوگوں کے رب کی...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-badge">🤲 روزانہ کی دعائیں</div>
+      <h2 class="section-title">پیاری <span>دعائیں</span></h2>
+    </div>
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.5rem;">
+      <div class="feature-card fade-in">
+        <h3>سونے کی دعا</h3>
+        <p class="arabic" style="font-size:1.5rem; margin:1rem 0;">بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي...</p>
+      </div>
+      <div class="feature-card fade-in">
+        <h3>کھانے سے پہلے کی دعا</h3>
+        <p class="arabic" style="font-size:1.5rem; margin:1rem 0;">بِسْمِ اللَّهِ وَعَلَى بَرَكَةِ اللَّهِ</p>
+      </div>
+      <div class="feature-card fade-in">
+        <h3>علم میں اضافے کی دعا</h3>
+        <p class="arabic" style="font-size:1.5rem; margin:1rem 0;">رَبِّ زِدْنِي عِلْمًا</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-badge">🕌 اللہ کے نام</div>
+      <h2 class="section-title"><span>اسماء الحسنیٰ</span> (99 نام)</h2>
+    </div>
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap:1rem; text-align:center;">
+      <div class="tajweed-card" style="padding:1rem;"><div class="arabic" style="font-size:1.8rem;">الرحمٰن</div><p style="font-size:0.8rem;">بڑا مہربان</p></div>
+      <div class="tajweed-card" style="padding:1rem;"><div class="arabic" style="font-size:1.8rem;">الرحیم</div><p style="font-size:0.8rem;">نہایت رحم والا</p></div>
+      <div class="tajweed-card" style="padding:1rem;"><div class="arabic" style="font-size:1.8rem;">الملک</div><p style="font-size:0.8rem;">حقیقی بادشاہ</p></div>
+      <div class="tajweed-card" style="padding:1rem;"><div class="arabic" style="font-size:1.8rem;">القدوس</div><p style="font-size:0.8rem;">انتہائی پاک</p></div>
+      <div class="tajweed-card" style="padding:1rem;"><div class="arabic" style="font-size:1.8rem;">السلام</div><p style="font-size:0.8rem;">سلامتی دینے والا</p></div>
+      <!-- ... add more as needed ... -->
+      <div style="grid-column: 1/-1; margin-top:1rem;"><a href="quran.html" class="btn-secondary">تمام نام دیکھیں</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo"><div class="nav-logo-icon">📖</div><div><span class="nav-logo-text">نور القرآن</span><span class="nav-logo-sub">آن لائن اکیڈمی</span></div></a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 نور القرآن اکیڈمی - کڈز زون</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
